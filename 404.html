@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan E. Diaz R. · Systems that make your data work</title>
+<meta name="x-title-key" content="home.title">
+<meta name="description" content="I turn messy spreadsheets, paper forms and manual reports into systems your team uses every day. Try four of them live, on sample data.">
+<meta property="og:title" content="Juan E. Diaz R. · Systems that make your data work">
+<meta property="og:description" content="Try four working systems live, on sample data, right in your browser.">
+<meta property="og:image" content="https://prismacode.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fbfbf8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121212'/%3E%3Ccircle cx='44' cy='42' r='6' fill='%2317b07f'/%3E%3Ctext x='12' y='45' font-family='Arial' font-weight='700' font-size='30' fill='%23fff'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/kit/site.css">
+<link rel="stylesheet" href="/kit/os.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="mark" href="/" data-loc="/">JEDR<span>.</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#demos" data-i18n="nav.demos">Live demos</a>
+      <a href="#os" data-i18n="nav.os">AI system</a>
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="/systems/" data-loc="/systems/" data-i18n="nav.work">All 42 systems</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-lang-btn="en">EN</button><button type="button" data-lang-btn="es">ES</button></div>
+    <a class="btn btn-dark btn-s keep" href="https://wa.me/2975664692" data-wa="wa.general" target="_blank" rel="noopener" data-i18n="nav.contact">WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="kicker"><span class="dot"></span><span data-i18n="hero.kicker">Juan E. Diaz R. · Systems &amp; data</span></p>
+    <h1 data-i18n-html="hero.h1">Your data, finally <em>working</em> for you.</h1>
+    <p class="lede" data-i18n="hero.lede">I build the tools that turn messy spreadsheets, paper forms and manual reports into systems your team uses every day. Don't take my word for it. Try them, right here.</p>
+    <div class="hero-actions">
+      <a class="btn btn-dark" href="#demos" data-i18n="hero.cta">Try a live demo</a>
+      <a class="link-arrow" href="https://wa.me/2975664692" data-wa="wa.process" target="_blank" rel="noopener" data-i18n="hero.cta2">Tell me about your process</a>
+    </div>
+    <p class="hero-note"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5l5 2v4c0 3.2-2.1 5.6-5 7-2.9-1.4-5-3.8-5-7v-4z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span data-i18n="hero.note">Made-up sample data. Everything runs in your browser.</span></p>
+  </section>
+
+  <section class="stage-sec wrap" id="demos" aria-label="Live demos">
+    <div class="segs"><div class="segs-in" role="tablist" aria-label="Demos">
+      <button class="seg-btn" role="tab" aria-selected="true" data-pane="0"><span data-i18n="d1.tab">Spend dashboard</span><span class="prog"><i></i></span></button>
+      <button class="seg-btn" role="tab" aria-selected="false" data-pane="1"><span data-i18n="d2.tab">Error check</span><span class="prog"><i></i></span></button>
+      <button class="seg-btn" role="tab" aria-selected="false" data-pane="2"><span data-i18n="d3.tab">Field survey</span><span class="prog"><i></i></span></button>
+      <button class="seg-btn" role="tab" aria-selected="false" data-pane="3"><span data-i18n="d4.tab">One-click report</span><span class="prog"><i></i></span></button>
+      <button class="seg-btn" role="tab" aria-selected="false" data-pane="4"><span data-i18n="d5.tab">Team songbook</span><span class="prog"><i></i></span></button>
+    </div></div>
+
+    <div class="stage" data-reveal>
+      <!-- 1 · dashboard -->
+      <div class="pane on" role="tabpanel">
+        <a class="stage-view" href="/demo/expenses/" data-loc="/demo/expenses/" aria-label="Open the spend dashboard demo" style="text-decoration:none;color:inherit">
+          <div class="pv">
+            <div class="pv-top"><i></i><i></i><i></i></div>
+            <div class="pv-kpis">
+              <div class="pv-kpi"><b>$368K</b><span data-i18n="pv.income">Income</span></div>
+              <div class="pv-kpi"><b>$288K</b><span data-i18n="pv.spend">Spending</span></div>
+              <div class="pv-kpi"><b style="color:var(--accent)">21.8%</b><span data-i18n="pv.margin">Margin</span></div>
+            </div>
+            <div class="pv-bars" id="pvBars"></div>
+          </div>
+        </a>
+        <div class="stage-copy">
+          <span class="tag" data-i18n="d1.tag">Bank export → dashboard</span>
+          <h2 data-i18n="d1.h">See where every dollar actually went.</h2>
+          <p data-i18n="d1.p">A year of a small bakery's bank transactions, sorted into categories automatically and turned into a dashboard the owner can click through.</p>
+          <ul><li data-i18n="d1.l1">Click any month or category to drill in</li><li data-i18n="d1.l2">Sort the few transactions it couldn't categorise</li><li data-i18n="d1.l3">Or drop in your own CSV. It never leaves your browser</li></ul>
+          <div class="row"><a class="btn btn-dark" href="/demo/expenses/" data-loc="/demo/expenses/" data-i18n="open">Open the demo</a><a class="link-arrow" href="/work/expense-analyzer" data-loc="/work/expense-analyzer" data-i18n="original">The real system</a></div>
+        </div>
+      </div>
+
+      <!-- 2 · data quality -->
+      <div class="pane" role="tabpanel">
+        <a class="stage-view" href="/demo/quality/" data-loc="/demo/quality/" aria-label="Open the error check demo" style="text-decoration:none;color:inherit">
+          <div class="pv">
+            <div class="pv-top"><i></i><i></i><i></i></div>
+            <div class="pv-rows">
+              <div class="pv-scan"></div>
+              <div class="pv-row h"><span>#</span><span data-i18n="pv.customer">Customer</span><span data-i18n="pv.region">Region</span><span>Qty</span><span>Total</span></div>
+              <div class="pv-row"><span>1041</span><span>Marlow &amp; Co</span><span>North</span><span>12</span><span>$1,140</span></div>
+              <div class="pv-row bad" style="--i:0"><span>1042</span><span>Brightwell</span><span>South</span><span>500</span><span class="flag sev-critical" data-i18n="pv.f1">Qty × 100?</span></div>
+              <div class="pv-row"><span>1043</span><span>Oakline</span><span>East</span><span>8</span><span>$760</span></div>
+              <div class="pv-row bad" style="--i:1"><span>1043</span><span>Oakline</span><span>East</span><span>8</span><span class="flag sev-critical" data-i18n="pv.f2">Duplicate</span></div>
+              <div class="pv-row"><span>1045</span><span>Fernhill</span><span>West</span><span>3</span><span>$285</span></div>
+              <div class="pv-row bad" style="--i:2"><span>1046</span><span>—</span><span>Nrth</span><span>6</span><span class="flag sev-critical" data-i18n="pv.f3">2 issues</span></div>
+              <div class="pv-row"><span>1047</span><span>Calder Ltd</span><span>North</span><span>20</span><span>$1,900</span></div>
+            </div>
+          </div>
+        </a>
+        <div class="stage-copy">
+          <span class="tag" data-i18n="d2.tag">Automatic data checks</span>
+          <h2 data-i18n="d2.h">Catch the bad record before it reaches the report.</h2>
+          <p data-i18n="d2.p">150 orders with mistakes hidden in them. One click finds every one, explains it in plain words, and shows how much it would have changed your numbers.</p>
+          <ul><li data-i18n="d2.l1">Eight rules, each one you can switch off</li><li data-i18n="d2.l2">Fix, or confirm as correct, record by record</li><li data-i18n="d2.l3">Break the data yourself and watch it get caught</li></ul>
+          <div class="row"><a class="btn btn-dark" href="/demo/quality/" data-loc="/demo/quality/" data-i18n="open">Open the demo</a><a class="link-arrow" href="/work/data-quality" data-loc="/work/data-quality" data-i18n="original">The real system</a></div>
+        </div>
+      </div>
+
+      <!-- 3 · survey -->
+      <div class="pane" role="tabpanel">
+        <a class="stage-view" href="/demo/survey/" data-loc="/demo/survey/" aria-label="Open the field survey demo" style="text-decoration:none;color:inherit">
+          <div class="pv-split">
+            <div class="phone"><div class="phone-in">
+              <div class="pv-steps"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+              <p class="pv-q" data-i18n="pv.q">Where are you staying?</p>
+              <div class="pv-opt" data-i18n="pv.o1">Hotel or resort</div>
+              <div class="pv-opt pick" data-i18n="pv.o2">Vacation rental</div>
+              <div class="pv-opt" data-i18n="pv.o3">Friends or family</div>
+              <div class="pv-opt" data-i18n="pv.o4">Cruise, day visit</div>
+            </div></div>
+            <div class="pv-live">
+              <div class="pv-card"><span style="color:var(--muted)" data-i18n="pv.resp">Responses today</span><br><b>237</b></div>
+              <div class="pv-card">
+                <div class="pv-hb" style="--i:0"><span>US</span><span style="width:92%"></span></div>
+                <div class="pv-hb" style="--i:1"><span>Canada</span><span style="width:54%"></span></div>
+                <div class="pv-hb" style="--i:2"><span data-i18n="pv.nl">Netherl.</span><span style="width:38%"></span></div>
+                <div class="pv-hb" style="--i:3"><span>Colombia</span><span style="width:24%"></span></div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <div class="stage-copy">
+          <span class="tag" data-i18n="d3.tag">Paper form → tablet</span>
+          <h2 data-i18n="d3.h">Fill in a survey and watch your answer land.</h2>
+          <p data-i18n="d3.p">The questionnaire your team used to type up by hand, rebuilt as a guided phone form. It checks answers as they're entered, skips what doesn't apply, and works with no signal.</p>
+          <ul><li data-i18n="d3.l1">Your response appears in the live dashboard</li><li data-i18n="d3.l2">Switch the signal off: answers queue, then sync</li><li data-i18n="d3.l3">See the old paper version side by side</li></ul>
+          <div class="row"><a class="btn btn-dark" href="/demo/survey/" data-loc="/demo/survey/" data-i18n="open">Open the demo</a><a class="link-arrow" href="/work/survey-digitization" data-loc="/work/survey-digitization" data-i18n="original">The real system</a></div>
+        </div>
+      </div>
+
+      <!-- 4 · report -->
+      <div class="pane" role="tabpanel">
+        <a class="stage-view" href="/demo/report/" data-loc="/demo/report/" aria-label="Open the one-click report demo" style="text-decoration:none;color:inherit">
+          <div class="pv-sheet">
+            <div class="pv-grid">
+              <div><span data-i18n="pv.region">Region</span><span>Q2 '25</span><span>Q2 '26</span></div>
+              <div><span>North</span><span>412,300</span><span>462,100</span></div>
+              <div><span>South</span><span>318,900</span><span>331,400</span></div>
+              <div><span>East</span><span>287,650</span><span>301,200</span></div>
+              <div><span>West</span><span>254,100</span><span>245,600</span></div>
+              <div><span>Total</span><span>1,272,950</span><span>1,340,300</span></div>
+            </div>
+            <span class="pv-arrow">→</span>
+            <div class="a4">
+              <span class="k" style="--i:0" data-i18n="pv.bulletin">Quarterly bulletin</span>
+              <span class="h" style="--i:1"></span>
+              <span class="ln" style="--i:2"></span><span class="ln" style="--i:2;width:86%"></span>
+              <div class="chart-mini" style="--i:3"><i style="height:60%"></i><i style="height:66%"></i><i style="height:45%"></i><i style="height:47%"></i><i style="height:40%"></i><i style="height:43%"></i><i style="height:36%"></i><i style="height:35%"></i></div>
+              <span class="ln" style="--i:4"></span><span class="ln" style="--i:4;width:92%"></span><span class="ln" style="--i:4;width:64%"></span>
+            </div>
+          </div>
+        </a>
+        <div class="stage-copy">
+          <span class="tag" data-i18n="d4.tag">Spreadsheet → publication</span>
+          <h2 data-i18n="d4.h">One button. The finished report.</h2>
+          <p data-i18n="d4.p">Edit the figures in a spreadsheet, press Generate, and get a formatted publication: tables, charts and the written summary, all computed from the numbers.</p>
+          <ul><li data-i18n="d4.l1">Change a number, and the sentences rewrite themselves</li><li data-i18n="d4.l2">Totals are checked before anything is published</li><li data-i18n="d4.l3">Print it or save it as a PDF</li></ul>
+          <div class="row"><a class="btn btn-dark" href="/demo/report/" data-loc="/demo/report/" data-i18n="open">Open the demo</a><a class="link-arrow" href="/work/publication-engine" data-loc="/work/publication-engine" data-i18n="original">The real system</a></div>
+        </div>
+      </div>
+
+      <!-- 5 · corario -->
+      <div class="pane" role="tabpanel">
+        <a class="stage-view pv-co-wrap" href="/demo/corario/" data-loc="/demo/corario/" aria-label="Open the Corario demo" style="text-decoration:none;color:inherit">
+          <div class="pv pv-co">
+            <div class="pv-co-head"><div><span>WORSHIP TEAM</span><b>Corario</b></div><span class="pv-co-off">&#9679; offline</span></div>
+            <div class="pv-co-grid">
+              <div class="pv-co-list">
+                <div class="pv-co-song"><i>A</i><div><b>Amazing Grace</b><span><em class="k">G</em><em class="b">76 BPM</em></span></div></div>
+                <div class="pv-co-song on"><i>I</i><div><b>It Is Well with My Soul</b><span><em class="k">C</em><em class="b">72 BPM</em></span></div></div>
+                <div class="pv-co-song"><i>B</i><div><b>Blessed Assurance</b><span><em class="k">D</em><em class="b">100 BPM</em></span></div></div>
+              </div>
+              <div class="pv-co-metro"><span>METRONOME</span><b>72</b><div class="pv-co-beats"><i></i><i></i><i></i><i></i></div></div>
+            </div>
+          </div>
+        </a>
+        <div class="stage-copy">
+          <span class="tag" data-i18n="d5.tag">An app for a whole team</span>
+          <h2 data-i18n="d5.h">A songbook that works with no signal.</h2>
+          <p data-i18n="d5.p">Every song with its key for each voice, its tempo and its lyrics, on every phone in the group. One file, nothing to install, no monthly bill.</p>
+          <ul><li data-i18n="d5.l1">Search inside the lyrics, filter by key or rhythm</li><li data-i18n="d5.l2">Switch between voices: the chords transpose live</li><li data-i18n="d5.l3">A real metronome with tap tempo</li></ul>
+          <div class="row"><a class="btn btn-dark" href="/demo/corario/" data-loc="/demo/corario/" data-i18n="open">Open the demo</a><a class="link-arrow" href="/work/corario" data-loc="/work/corario" data-i18n="original">The real system</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="os" id="os">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="kicker" data-i18n="os.k">My own operating system</p>
+        <h2 data-i18n-html="os.h">And the AI system I run <em>my own work</em> on.</h2>
+        <p data-i18n="os.p">Four pieces of it, rebuilt on sample data so you can use them. Same engineering, pointed at your problem.</p>
+      </div>
+      <div class="bento">
+        <a class="bt bt-wide" href="/demo/command/" data-loc="/demo/command/" data-reveal style="--rd:0ms">
+          <div class="bt-pv pv-cc"><div class="pv-cc-h"><b>A.I.O.S. // COMMAND CENTER</b><span><em>11</em> active <em class="y">5</em> queued <em class="r">3</em> blocked</span></div>
+            <div class="pv-cc-rows">
+              <div><i class="g"></i><span>pipeline-alpha</span><s><u style="--w:72%"></u></s><span>&gt;&gt; verified checksum 2,523 chunks</span></div>
+              <div><i class="g"></i><span>workflow-ingest</span><s><u style="--w:44%"></u></s><span>&gt;&gt; processed batch 1,204 rows</span></div>
+              <div><i class="r"></i><span>vault-classify</span><s><u class="r" style="--w:25%"></u></s><span class="r">&gt;&gt; !! checksum mismatch</span></div>
+              <div><i class="g"></i><span>automation-sync</span><s><u style="--w:88%"></u></s><span>&gt;&gt; indexed 3,292 notes</span></div>
+              <div><i class="y"></i><span>vault-summarize</span><s><u class="y" style="--w:6%"></u></s><span>&gt;&gt; waiting for slot</span></div>
+            </div>
+            <div class="pv-cc-term">aios@cockpit:~$ <span>status</span><i></i></div></div>
+          <div class="bt-copy"><span class="tag" data-i18n="os.cc.t">Command Center</span><h3 data-i18n="os.cc.h">One screen for every project, job and terminal.</h3><p data-i18n="os.cc.p">Watch jobs run, retry the blocked ones, reconnect a system, type into a live terminal.</p><span class="link-arrow" data-i18n="open">Open the demo</span></div>
+        </a>
+        <a class="bt" href="/demo/aios/" data-loc="/demo/aios/" data-reveal style="--rd:60ms">
+          <div class="bt-pv pv-ai"><div class="pv-ai-file"><span class="h">## Client work</span><span class="hit">- website-redesign · next: pricing page review</span><span>- grant-report · waiting on finance export</span><span>- bakery-dashboard · supplier breakdown</span><span class="h">## Operations</span><span>- invoicing · send on the 1st</span></div>
+            <div class="pv-ai-vs"><b>2 <small>files</small></b><s>4,212 files</s></div></div>
+          <div class="bt-copy"><span class="tag" data-i18n="os.ai.t">AIOS memory and rules</span><h3 data-i18n="os.ai.h">An assistant that knows your work by reading two files.</h3><p data-i18n="os.ai.p">Ask it a question, edit a project's next step, write a rule once for every AI tool.</p><span class="link-arrow" data-i18n="open">Open the demo</span></div>
+        </a>
+        <a class="bt" href="/demo/morning/" data-loc="/demo/morning/" data-reveal style="--rd:120ms">
+          <div class="bt-pv pv-mb"><div class="pv-mb-time">06:50</div><div class="pv-mb-n"><i>R</i><div><b data-i18n="os.mb.n">Morning brief</b><span class="pv-mb-line">&#9654; <span class="pv-mb-wave"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></span> 0:22</span></div></div></div>
+          <div class="bt-copy"><span class="tag" data-i18n="os.mb.t">Morning Brief</span><h3 data-i18n="os.mb.h">What ran overnight, as one voice note.</h3><p data-i18n="os.mb.p">Press play and hear it. Make a job fail and hear the brief change.</p><span class="link-arrow" data-i18n="open">Open the demo</span></div>
+        </a>
+        <a class="bt" href="/demo/vault/" data-loc="/demo/vault/" data-reveal style="--rd:180ms">
+          <div class="bt-pv pv-vt"><svg viewBox="0 0 240 140" aria-hidden="true">
+            <g stroke="#3a3a36" stroke-width="1"><line x1="120" y1="70" x2="60" y2="35"/><line x1="120" y1="70" x2="185" y2="40"/><line x1="120" y1="70" x2="70" y2="110"/><line x1="120" y1="70" x2="175" y2="108"/><line x1="60" y1="35" x2="28" y2="72"/><line x1="185" y1="40" x2="218" y2="78"/><line x1="70" y1="110" x2="28" y2="72"/><line x1="175" y1="108" x2="218" y2="78"/><line x1="60" y1="35" x2="185" y2="40"/></g>
+            <circle cx="120" cy="70" r="9" fill="#f4f3ee"/><circle cx="60" cy="35" r="6" fill="#17b07f"/><circle cx="185" cy="40" r="6" fill="#d9733a"/><circle cx="70" cy="110" r="5" fill="#17b07f"/><circle cx="175" cy="108" r="5" fill="#8aa3bb"/><circle cx="28" cy="72" r="4" fill="#9b7bb0"/><circle cx="218" cy="78" r="4" fill="#d9733a"/></svg></div>
+          <div class="bt-copy"><span class="tag" data-i18n="os.vt.t">Research Vault</span><h3 data-i18n="os.vt.h">Notes that stay findable as they grow.</h3><p data-i18n="os.vt.p">Follow links between notes, drag the graph, ask a question and see how few files it needs.</p><span class="link-arrow" data-i18n="open">Open the demo</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="proof">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="kicker" data-i18n="proof.k">Not just demos</p>
+        <h2 data-i18n-html="proof.h">The real versions run <em>every month.</em></h2>
+        <p data-i18n="proof.p">Each demo is a working copy of a system I built for real work, with the real data swapped for made-up data. These are the originals.</p>
+      </div>
+      <div class="stats">
+        <div class="stat" data-reveal style="--rd:0ms"><b>270K<small>+</small></b><p data-i18n="proof.s1">records checked every month before a figure is published</p><span data-i18n="proof.s1b">Data quality monitor</span></div>
+        <div class="stat" data-reveal style="--rd:90ms"><b>129<small>/129</small></b><p data-i18n="proof.s2">checks passed proving a moved process changed nothing</p><span data-i18n="proof.s2b">Statistical pipeline migration</span></div>
+        <div class="stat" data-reveal style="--rd:180ms"><b>17</b><p data-i18n="proof.s3">publication pages generated by one script, from one workbook</p><span data-i18n="proof.s3b">Publication engine</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="how">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="kicker" data-i18n="how.k">How we'd work</p>
+        <h2 data-i18n-html="how.h">You see it working <em>before</em> it touches your data.</h2>
+      </div>
+      <div class="steps">
+        <div class="step" data-reveal style="--rd:0ms"><h3 data-i18n="how.1h">Show me the mess</h3><p data-i18n="how.1p">A short call. You walk me through how it's done today: the spreadsheet, the form, the report that eats your week.</p></div>
+        <div class="step" data-reveal style="--rd:90ms"><h3 data-i18n="how.2h">Try it on sample data</h3><p data-i18n="how.2p">I build it first on made-up data, exactly like the demos above. You click through it and tell me what's wrong before any real record is involved.</p></div>
+        <div class="step" data-reveal style="--rd:180ms"><h3 data-i18n="how.3h">Your team runs it</h3><p data-i18n="how.3p">It goes live on your data, documented and handed over. You own it, and you know exactly how it works.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalogue">
+    <div class="wrap">
+      <div class="cat-card" data-reveal>
+        <div>
+          <p class="kicker" data-i18n="cat.k">The full catalogue</p>
+          <h2 data-i18n="cat.h">42 systems, one page each.</h2>
+          <p data-i18n="cat.p">Official statistics, AI tooling and decision systems: every project with what it does, where it stands, and a one-page PDF.</p>
+        </div>
+        <div class="cat-actions">
+          <a class="btn btn-dark" href="/systems/" data-loc="/systems/" data-i18n="cat.b1">Browse all 42</a>
+          <a class="btn btn-ghost" href="/Juan_E_Diaz_R_Systems_Portfolio.pdf" data-i18n="cat.b2">2-page overview (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="closer">
+  <div class="wrap">
+    <p class="kicker" data-i18n="close.k">Your turn</p>
+    <h2 data-i18n-html="close.h">Have a process that <em>eats your week?</em></h2>
+    <p data-i18n="close.p">Tell me what it is. If a system can fix it, I'll show you a working version on sample data first.</p>
+    <a class="btn btn-light" href="https://wa.me/2975664692" data-wa="wa.process" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg><span data-i18n="close.b">Message me on WhatsApp</span></a>
+    <span class="mail">WhatsApp +297 566 4692</span>
+    <div class="foot"><span>© 2026 Juan E. Diaz R.</span><span><a href="/systems/" data-loc="/systems/" data-i18n="nav.work">All 42 systems</a></span></div>
+  </div>
+</footer>
+
+<script src="/kit/core.js"></script>
+<script>
+Kit.I18N.add({
+  en: {
+    "home.title": "Juan E. Diaz R. · Systems that make your data work",
+    "nav.demos": "Live demos", "nav.how": "How it works", "nav.work": "All 42 systems", "nav.contact": "WhatsApp",
+    "hero.kicker": "Juan E. Diaz R. · Systems & data",
+    "hero.h1": "Your data, finally <em>working</em> for you.",
+    "hero.lede": "I build the tools that turn messy spreadsheets, paper forms and manual reports into systems your team uses every day. Don't take my word for it. Try them, right here.",
+    "hero.cta": "Try a live demo", "hero.cta2": "Tell me about your process",
+    "hero.note": "Made-up sample data. Everything runs in your browser.",
+    "open": "Open the demo", "original": "The real system",
+    "d1.tab": "Spend dashboard", "d1.tag": "Bank export → dashboard", "d1.h": "See where every dollar actually went.",
+    "d1.p": "A year of a small bakery's bank transactions, sorted into categories automatically and turned into a dashboard the owner can click through.",
+    "d1.l1": "Click any month or category to drill in", "d1.l2": "Sort the few transactions it couldn't categorise", "d1.l3": "Or drop in your own CSV. It never leaves your browser",
+    "d2.tab": "Error check", "d2.tag": "Automatic data checks", "d2.h": "Catch the bad record before it reaches the report.",
+    "d2.p": "150 orders with mistakes hidden in them. One click finds every one, explains it in plain words, and shows how much it would have changed your numbers.",
+    "d2.l1": "Eight rules, each one you can switch off", "d2.l2": "Fix, or confirm as correct, record by record", "d2.l3": "Break the data yourself and watch it get caught",
+    "d3.tab": "Field survey", "d3.tag": "Paper form → tablet", "d3.h": "Fill in a survey and watch your answer land.",
+    "d3.p": "The questionnaire your team used to type up by hand, rebuilt as a guided phone form. It checks answers as they're entered, skips what doesn't apply, and works with no signal.",
+    "d3.l1": "Your response appears in the live dashboard", "d3.l2": "Switch the signal off: answers queue, then sync", "d3.l3": "See the old paper version side by side",
+    "d4.tab": "One-click report", "d4.tag": "Spreadsheet → publication", "d4.h": "One button. The finished report.",
+    "d4.p": "Edit the figures in a spreadsheet, press Generate, and get a formatted publication: tables, charts and the written summary, all computed from the numbers.",
+    "d4.l1": "Change a number, and the sentences rewrite themselves", "d4.l2": "Totals are checked before anything is published", "d4.l3": "Print it or save it as a PDF",
+    "pv.income": "Income", "pv.spend": "Spending", "pv.margin": "Margin", "pv.customer": "Customer", "pv.region": "Region",
+    "pv.f1": "Qty × 100?", "pv.f2": "Duplicate", "pv.f3": "2 issues", "pv.q": "Where are you staying?",
+    "pv.o1": "Hotel or resort", "pv.o2": "Vacation rental", "pv.o3": "Friends or family", "pv.o4": "Cruise, day visit",
+    "pv.resp": "Responses today", "pv.nl": "Netherl.", "pv.bulletin": "Quarterly bulletin",
+    "nav.os": "AI system",
+    "d5.tab": "Team songbook", "d5.tag": "An app for a whole team", "d5.h": "A songbook that works with no signal.",
+    "d5.p": "Every song with its key for each voice, its tempo and its lyrics, on every phone in the group. One file, nothing to install, no monthly bill.",
+    "d5.l1": "Search inside the lyrics, filter by key or rhythm", "d5.l2": "Switch between voices: the chords transpose live", "d5.l3": "A real metronome with tap tempo",
+    "os.k": "My own operating system", "os.h": "And the AI system I run <em>my own work</em> on.",
+    "os.p": "Four pieces of it, rebuilt on sample data so you can use them. Same engineering, pointed at your problem.",
+    "os.cc.t": "Command Center", "os.cc.h": "One screen for every project, job and terminal.", "os.cc.p": "Watch jobs run, retry the blocked ones, reconnect a system, type into a live terminal.",
+    "os.ai.t": "AIOS memory and rules", "os.ai.h": "An assistant that knows your work by reading two files.", "os.ai.p": "Ask it a question, edit a project's next step, write a rule once for every AI tool.",
+    "os.mb.t": "Morning Brief", "os.mb.n": "Morning brief", "os.mb.h": "What ran overnight, as one voice note.", "os.mb.p": "Press play and hear it. Make a job fail and hear the brief change.",
+    "os.vt.t": "Research Vault", "os.vt.h": "Notes that stay findable as they grow.", "os.vt.p": "Follow links between notes, drag the graph, ask a question and see how few files it needs.",
+    "proof.k": "Not just demos", "proof.h": "The real versions run <em>every month.</em>",
+    "proof.p": "Each demo is a working copy of a system I built for real work, with the real data swapped for made-up data. These are the originals.",
+    "proof.s1": "records checked every month before a figure is published", "proof.s1b": "Data quality monitor",
+    "proof.s2": "checks passed proving a moved process changed nothing", "proof.s2b": "Statistical pipeline migration",
+    "proof.s3": "publication pages generated by one script, from one workbook", "proof.s3b": "Publication engine",
+    "how.k": "How we'd work", "how.h": "You see it working <em>before</em> it touches your data.",
+    "how.1h": "Show me the mess", "how.1p": "A short call. You walk me through how it's done today: the spreadsheet, the form, the report that eats your week.",
+    "how.2h": "Try it on sample data", "how.2p": "I build it first on made-up data, exactly like the demos above. You click through it and tell me what's wrong before any real record is involved.",
+    "how.3h": "Your team runs it", "how.3p": "It goes live on your data, documented and handed over. You own it, and you know exactly how it works.",
+    "cat.k": "The full catalogue", "cat.h": "42 systems, one page each.",
+    "cat.p": "Official statistics, AI tooling and decision systems: every project with what it does, where it stands, and a one-page PDF.",
+    "cat.b1": "Browse all 42", "cat.b2": "2-page overview (PDF)",
+    "close.k": "Your turn", "close.h": "Have a process that <em>eats your week?</em>",
+    "close.p": "Tell me what it is. If a system can fix it, I'll show you a working version on sample data first.",
+    "close.b": "Message me on WhatsApp",
+  },
+  es: {
+    "home.title": "Juan E. Diaz R. · Sistemas que ponen tus datos a trabajar",
+    "nav.demos": "Demos en vivo", "nav.how": "Cómo trabajo", "nav.work": "Los 42 sistemas", "nav.contact": "WhatsApp",
+    "hero.kicker": "Juan E. Diaz R. · Sistemas y datos",
+    "hero.h1": "Tus datos, por fin <em>trabajando</em> para ti.",
+    "hero.lede": "Construyo las herramientas que convierten hojas de cálculo desordenadas, formularios en papel y reportes manuales en sistemas que tu equipo usa todos los días. No me creas a mí: pruébalos, aquí mismo.",
+    "hero.cta": "Probar una demo", "hero.cta2": "Cuéntame tu proceso",
+    "hero.note": "Datos de ejemplo inventados. Todo corre en tu navegador.",
+    "open": "Abrir la demo", "original": "El sistema real",
+    "d1.tab": "Panel de gastos", "d1.tag": "Extracto bancario → panel", "d1.h": "Mira a dónde se fue cada dólar.",
+    "d1.p": "Un año de transacciones bancarias de una pequeña panadería, clasificadas automáticamente y convertidas en un panel que la dueña puede explorar con un clic.",
+    "d1.l1": "Haz clic en un mes o una categoría para profundizar", "d1.l2": "Clasifica las pocas transacciones que no pudo ubicar", "d1.l3": "O carga tu propio CSV. Nunca sale de tu navegador",
+    "d2.tab": "Detector de errores", "d2.tag": "Revisión automática de datos", "d2.h": "Atrapa el registro malo antes de que llegue al reporte.",
+    "d2.p": "150 pedidos con errores escondidos. Un clic los encuentra todos, los explica en palabras simples y muestra cuánto habrían cambiado tus cifras.",
+    "d2.l1": "Ocho reglas, cada una se puede apagar", "d2.l2": "Corrige o confirma como correcto, registro por registro", "d2.l3": "Daña los datos tú mismo y mira cómo lo atrapa",
+    "d3.tab": "Encuesta de campo", "d3.tag": "Formulario en papel → tablet", "d3.h": "Llena una encuesta y mira llegar tu respuesta.",
+    "d3.p": "El cuestionario que tu equipo transcribía a mano, convertido en un formulario guiado para el teléfono. Valida las respuestas al momento, salta lo que no aplica y funciona sin señal.",
+    "d3.l1": "Tu respuesta aparece en el panel en vivo", "d3.l2": "Apaga la señal: las respuestas esperan y luego se sincronizan", "d3.l3": "Compara con la versión en papel",
+    "d4.tab": "Reporte en un clic", "d4.tag": "Hoja de cálculo → publicación", "d4.h": "Un botón. El reporte terminado.",
+    "d4.p": "Edita las cifras en una hoja de cálculo, presiona Generar y obtén una publicación con formato: tablas, gráficos y el resumen escrito, todo calculado a partir de los números.",
+    "d4.l1": "Cambia un número y las frases se reescriben solas", "d4.l2": "Los totales se verifican antes de publicar", "d4.l3": "Imprímelo o guárdalo como PDF",
+    "pv.income": "Ingresos", "pv.spend": "Gastos", "pv.margin": "Margen", "pv.customer": "Cliente", "pv.region": "Región",
+    "pv.f1": "¿Cant. × 100?", "pv.f2": "Duplicado", "pv.f3": "2 errores", "pv.q": "¿Dónde te estás quedando?",
+    "pv.o1": "Hotel o resort", "pv.o2": "Alquiler vacacional", "pv.o3": "Amigos o familia", "pv.o4": "Crucero, de paso",
+    "pv.resp": "Respuestas hoy", "pv.nl": "P. Bajos", "pv.bulletin": "Boletín trimestral",
+    "nav.os": "Sistema de IA",
+    "d5.tab": "Cancionero", "d5.tag": "Una app para todo un equipo", "d5.h": "Un cancionero que funciona sin señal.",
+    "d5.p": "Cada canción con el tono de cada voz, su tempo y su letra, en el teléfono de todo el grupo. Un solo archivo, nada que instalar, sin mensualidad.",
+    "d5.l1": "Busca dentro de las letras, filtra por tono o ritmo", "d5.l2": "Cambia de voz: los acordes se transponen al instante", "d5.l3": "Un metrónomo real con tap tempo",
+    "os.k": "Mi propio sistema operativo", "os.h": "Y el sistema de IA con el que <em>hago mi propio trabajo.</em>",
+    "os.p": "Cuatro piezas, reconstruidas con datos de ejemplo para que las uses. La misma ingeniería, apuntada a tu problema.",
+    "os.cc.t": "Centro de mando", "os.cc.h": "Una pantalla para cada proyecto, tarea y terminal.", "os.cc.p": "Mira las tareas correr, reintenta las bloqueadas, reconecta un sistema, escribe en una terminal en vivo.",
+    "os.ai.t": "Memoria y reglas de AIOS", "os.ai.h": "Un asistente que conoce tu trabajo leyendo dos archivos.", "os.ai.p": "Hazle una pregunta, edita el siguiente paso de un proyecto, escribe una regla una vez para todas las herramientas de IA.",
+    "os.mb.t": "Resumen matutino", "os.mb.n": "Resumen matutino", "os.mb.h": "Lo que corrió de noche, en una nota de voz.", "os.mb.p": "Dale play y escúchalo. Haz fallar una tarea y escucha cómo cambia.",
+    "os.vt.t": "Bóveda de investigación", "os.vt.h": "Notas que se siguen encontrando a medida que crecen.", "os.vt.p": "Sigue los enlaces entre notas, arrastra el grafo, haz una pregunta y mira qué pocos archivos necesita.",
+    "proof.k": "No son solo demos", "proof.h": "Las versiones reales corren <em>cada mes.</em>",
+    "proof.p": "Cada demo es una copia funcional de un sistema que construí para trabajo real, con los datos reales cambiados por datos inventados. Estos son los originales.",
+    "proof.s1": "registros revisados cada mes antes de publicar una cifra", "proof.s1b": "Monitor de calidad de datos",
+    "proof.s2": "verificaciones superadas que prueban que un proceso migrado no cambió nada", "proof.s2b": "Migración de un proceso estadístico",
+    "proof.s3": "páginas de publicación generadas por un solo script, desde un solo libro", "proof.s3b": "Motor de publicación",
+    "how.k": "Cómo trabajaríamos", "how.h": "Lo ves funcionando <em>antes</em> de que toque tus datos.",
+    "how.1h": "Muéstrame el desorden", "how.1p": "Una llamada corta. Me enseñas cómo se hace hoy: la hoja de cálculo, el formulario, el reporte que te consume la semana.",
+    "how.2h": "Pruébalo con datos de ejemplo", "how.2p": "Primero lo construyo con datos inventados, igual que las demos de arriba. Lo recorres y me dices qué falla antes de que intervenga un solo registro real.",
+    "how.3h": "Tu equipo lo opera", "how.3p": "Sale en vivo con tus datos, documentado y entregado. Es tuyo, y sabes exactamente cómo funciona.",
+    "cat.k": "El catálogo completo", "cat.h": "42 sistemas, una página cada uno.",
+    "cat.p": "Estadísticas oficiales, herramientas de IA y sistemas de decisión: cada proyecto con lo que hace, en qué estado está y un PDF de una página.",
+    "cat.b1": "Ver los 42", "cat.b2": "Resumen de 2 páginas (PDF)",
+    "close.k": "Tu turno", "close.h": "¿Tienes un proceso que <em>te consume la semana?</em>",
+    "close.p": "Cuéntame cuál es. Si un sistema lo puede resolver, primero te muestro una versión funcionando con datos de ejemplo.",
+    "close.b": "Escríbeme por WhatsApp",
+  },
+});
+
+/* preview bars for the dashboard pane */
+(function () {
+  const months = [30, 26, 34, 31, 28, 25, 27, 29, 26, 33, 38, 44];
+  const cols = ["var(--accent)", "#2b2b2b", "#c8a96a", "#8aa3bb"];
+  document.getElementById("pvBars").innerHTML = months.map((m, i) =>
+    `<div style="--i:${i};height:${m * 2}%">${[.38, .27, .2, .15].map((f, k) => `<span style="flex:${f};background:${cols[k]}"></span>`).join("")}</div>`).join("");
+})();
+
+/* segmented stage: auto-advance until the visitor takes over */
+(function () {
+  const btns = Kit.$$(".seg-btn"), panes = Kit.$$(".pane");
+  const DUR = 7000;
+  let cur = 0, auto = true, t0 = performance.now(), raf;
+  function show(i) {
+    cur = i;
+    btns.forEach((b, k) => { b.setAttribute("aria-selected", String(k === i)); b.querySelector(".prog i").style.width = "0"; });
+    panes.forEach((p, k) => p.classList.toggle("on", k === i));
+    t0 = performance.now();
+  }
+  btns.forEach((b, i) => b.addEventListener("click", () => { auto = false; btns.forEach((x) => x.querySelector(".prog").style.display = "none"); show(i); }));
+  const stage = document.querySelector(".stage");
+  let hover = false;
+  stage.addEventListener("pointerenter", () => { hover = true; });
+  stage.addEventListener("pointerleave", () => { hover = false; t0 = performance.now() - (parseFloat(btns[cur].querySelector(".prog i").style.width) || 0) / 100 * DUR; });
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce) { auto = false; btns.forEach((x) => x.querySelector(".prog").style.display = "none"); }
+  function tick(now) {
+    if (auto && !hover && !document.hidden) {
+      const p = Math.min(1, (now - t0) / DUR);
+      btns[cur].querySelector(".prog i").style.width = p * 100 + "%";
+      if (p >= 1) show((cur + 1) % panes.length);
+    }
+    raf = requestAnimationFrame(tick);
+  }
+  raf = requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
