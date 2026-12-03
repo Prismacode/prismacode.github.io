@@ -41,23 +41,24 @@
 .bt-copy .link-arrow { color: #5fd6a9; margin-top: 8px; }
 .bt:hover .link-arrow::after { transform: translateX(4px); }
 
-.pv-cc { background: radial-gradient(800px 300px at 50% 0%, #0b2416, #040806 70%); font-family: var(--mono); color: #d4f7df; font-size: 11px; place-items: stretch; align-content: center; gap: 10px; }
-.pv-cc-h { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; border-bottom: 1px solid #1d4630; padding-bottom: 8px; }
-.pv-cc-h b { color: #35d68f; letter-spacing: .2em; font-weight: 600; text-shadow: 0 0 14px rgba(53,214,143,.5); }
-.pv-cc-h span { color: #5f8f70; } .pv-cc-h em { font-style: normal; color: #35d68f; } .pv-cc-h em.y { color: #f2c14e; } .pv-cc-h em.r { color: #ff5a52; }
-.pv-cc-rows { display: grid; gap: 6px; }
-.pv-cc-rows div { display: grid; grid-template-columns: 10px 120px 60px 1fr; gap: 10px; align-items: center; white-space: nowrap; }
-.pv-cc-rows div span:last-child { overflow: hidden; text-overflow: ellipsis; color: #5f8f70; }
-.pv-cc-rows span.r { color: #ff5a52 !important; }
+.pv-cc { background: radial-gradient(90% 80% at 80% -10%, #e4eaf1, transparent 65%), linear-gradient(165deg, #c3ccd7, #b7c1ce); color: #171b22; font-size: 12px; place-items: stretch; align-content: center; gap: 10px; }
+.pv-cc-h, .pv-cc-rows { background: linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,.3)); border: 1px solid rgba(255,255,255,.62); border-radius: 14px; box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 14px 22px -16px rgba(40,52,72,.45); }
+.pv-cc-h { display: flex; justify-content: space-between; gap: 4px 10px; flex-wrap: wrap; padding: 10px 14px; }
+.pv-cc-h b { font-weight: 600; }
+.pv-cc-h span { color: #343c49; } .pv-cc-h em { font-style: normal; font-weight: 600; color: #14543a; } .pv-cc-h em.y { color: #6f3f09; } .pv-cc-h em.r { color: #931b16; }
+.pv-cc-rows { display: grid; gap: 7px; padding: 12px 14px; }
+.pv-cc-rows div { display: grid; grid-template-columns: 10px 110px 60px 1fr; gap: 10px; align-items: center; white-space: nowrap; }
+.pv-cc-rows div span:last-child { overflow: hidden; text-overflow: ellipsis; color: #3f4856; }
+.pv-cc-rows div span.r { color: #931b16; }
 .pv-cc-rows i { width: 8px; height: 8px; border-radius: 50%; }
-.pv-cc-rows i.g { background: #35d68f; box-shadow: 0 0 8px #35d68f; } .pv-cc-rows i.r { background: #ff5a52; box-shadow: 0 0 8px #ff5a52; } .pv-cc-rows i.y { background: #f2c14e; }
-.pv-cc-rows s { height: 5px; background: #10201a; border-radius: 2px; overflow: hidden; text-decoration: none; display: block; }
-.pv-cc-rows u { display: block; height: 100%; width: var(--w); background: #35d68f; animation: ccgrow 6s ease-in-out infinite alternate; }
-.pv-cc-rows u.r { background: #ff5a52; animation: none; } .pv-cc-rows u.y { background: #f2c14e; }
+.pv-cc-rows i.g { background: #2f8a62; } .pv-cc-rows i.r { background: #c2463d; } .pv-cc-rows i.y { background: #bd8427; }
+.pv-cc-rows s { height: 6px; border-radius: 99px; overflow: hidden; text-decoration: none; display: block; box-shadow: inset 0 1px 3px rgba(40,52,72,.28), 0 1px 0 rgba(255,255,255,.75); }
+.pv-cc-rows u { display: block; height: 100%; width: var(--w); border-radius: 99px; background: #2f8a62; animation: ccgrow 6s ease-in-out infinite alternate; }
+.pv-cc-rows u.r { background: #c2463d; animation: none; } .pv-cc-rows u.y { background: #bd8427; }
 @keyframes ccgrow { from { width: calc(var(--w) * .7); } }
-.pv-cc-term { color: #35d68f; border-top: 1px solid #1d4630; padding-top: 8px; }
-.pv-cc-term span { color: #d4f7df; }
-.pv-cc-term i { display: inline-block; width: 7px; height: 13px; background: #35d68f; vertical-align: -2px; margin-left: 4px; animation: blinkc 1s steps(2) infinite; }
+.pv-cc-term { font-family: var(--mono); font-size: 11px; color: #7ccba2; background: #1d1f23; border-radius: 14px; padding: 10px 14px; }
+.pv-cc-term span { color: #e8ebf0; }
+.pv-cc-term i { display: inline-block; width: 7px; height: 13px; background: #7ccba2; vertical-align: -2px; margin-left: 4px; animation: blinkc 1s steps(2) infinite; }
 @keyframes blinkc { 50% { opacity: 0; } }
 .pv-ai { place-items: stretch; align-content: center; gap: 10px; }
 .pv-ai-file { background: #0f100f; border-radius: 12px; padding: 12px 14px; font: 10.5px/1.75 var(--mono); color: #b9c2b9; display: grid; }

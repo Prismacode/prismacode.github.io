@@ -7,7 +7,8 @@
   I18N.add({
     en: {
       "cc.title": "Command Center · live demo", "cc.name": "Command Center", "cc.sub": "Command Center",
-      "nav.cockpit": "Cockpit", "nav.term": "Terminal",
+      "nav.cockpit": "Cockpit", "nav.term": "Terminal", "nav.label": "Sections",
+      "knob.word": "Style", "knob.label": "Dark mode", "knob.tip": "Drag or click to switch light and dark",
       "tour.1": "Watch the board run. Click any job to see its steps and log.", "tour.2": "A red job is blocked: open it and press Retry. The data node is offline: reconnect it.",
       "tour.3": "Open the terminal and type “help”, then try “run pipeline-zeta”.",
       "h.projects": "Projects", "h.active": "Active", "h.queued": "Queued", "h.blocked": "Blocked", "h.systems": "Systems", "h.uptime": "Uptime",
@@ -27,7 +28,8 @@
     },
     es: {
       "cc.title": "Command Center · demo en vivo", "cc.name": "Command Center", "cc.sub": "Centro de mando",
-      "nav.cockpit": "Cabina", "nav.term": "Terminal",
+      "nav.cockpit": "Cabina", "nav.term": "Terminal", "nav.label": "Secciones",
+      "knob.word": "Estilo", "knob.label": "Modo oscuro", "knob.tip": "Arrastra o haz clic para cambiar entre claro y oscuro",
       "tour.1": "Mira el tablero trabajar. Haz clic en cualquier tarea para ver sus pasos y su registro.", "tour.2": "Una tarea roja está bloqueada: ábrela y presiona Reintentar. El nodo de datos está fuera de línea: reconéctalo.",
       "tour.3": "Abre la terminal y escribe “help”, luego prueba “run pipeline-zeta”.",
       "h.projects": "Proyectos", "h.active": "Activas", "h.queued": "En cola", "h.blocked": "Bloqueadas", "h.systems": "Sistemas", "h.uptime": "Activo",
@@ -72,7 +74,7 @@
     feed: [], dn: [false, false, false], open: null, started: Date.now(), term: [], hist: [], hi: -1 };
 
   function lineFor(j) {
-    if (j.status === "blocked") return `!! ${j.why}`;
+    if (j.status === "blocked") return j.why;
     if (j.status === "queued") return `waiting for slot · position ${jobs.filter((x) => x.group === j.group && x.status === "queued").indexOf(j) + 1 || 1}`;
     if (j.status === "done") return `completed · ${F.num(R.int(400, 9000))} ${R.pick(OBJ)} · exit 0`;
     if (j.status === "paused") return "paused by operator";
@@ -108,12 +110,13 @@
   const dot = (s) => `<i class="cc-dot ${s}"></i>`;
   const bar = (j) => `<span class="cc-bar"><i class="${j.status}" style="width:${Math.round(j.p)}%"></i></span>`;
 
+  const onTerm = () => location.hash.startsWith("#/term");
   function header() {
     const c = counts(), up = Math.floor((Date.now() - S.started) / 1000) + 86400 * 3 + 3600 * 7;
     const uptime = `${Math.floor(up / 86400)}d ${String(Math.floor((up % 86400) / 3600)).padStart(2, "0")}:${String(Math.floor((up % 3600) / 60)).padStart(2, "0")}`;
     return `<header class="cc-head">
-      <div class="cc-brand"><span class="radar"><i></i></span><div><b>A.I.O.S. <em>//</em> COMMAND CENTER</b>
-        <div class="cc-modes">${["cockpit", "board", "mini"].map((m) => `<button type="button" data-mode="${m}" aria-pressed="${S.mode === m}">${t("m." + m)}</button>`).join("")}</div></div></div>
+      <div class="cc-brand"><span class="bead"></span><div><b><em>A.I.O.S.</em>Command Center</b>
+        <div class="cc-modes">${["cockpit", "board", "mini"].map((m) => `<button type="button" data-mode="${m}" aria-pressed="${S.mode === m && !onTerm()}">${t("m." + m)}</button>`).join("")}</div></div></div>
       <div class="cc-stats">
         <div><b>${jobs.length}</b><span>${t("h.projects")}</span></div>
         <div><b class="g">${c.a}</b><span>${t("h.active")}</span></div>
@@ -130,8 +133,8 @@
       ${Object.keys(GROUPS).map((g) => {
         const js = jobs.filter((j) => j.group === g);
         const gc = { a: js.filter((j) => j.status === "running").length, q: js.filter((j) => j.status === "queued").length, b: js.filter((j) => j.status === "blocked").length };
-        return `<div class="cc-group"><div class="cc-gh"><span>▾ ${t("g." + g)}</span><em>${t("b.sum", gc)}</em></div>
-          ${js.map((j) => `<button type="button" class="cc-row ${j.status}${S.open === j.name ? " sel" : ""}" data-job="${j.name}">${dot(j.status)}<span class="nm">${j.name}</span>${bar(j)}<span class="ln">&gt;&gt; ${esc(j.line)}</span><span class="pc">${j.status === "running" ? Math.round(j.p) + "%" : t("s." + j.status)}</span></button>`).join("")}</div>`;
+        return `<div class="cc-group"><div class="cc-gh"><span>${t("g." + g)}</span><em>${t("b.sum", gc)}</em></div>
+          ${js.map((j) => `<button type="button" class="cc-row ${j.status}${S.open === j.name ? " sel" : ""}" data-job="${j.name}">${dot(j.status)}<span class="nm">${j.name}</span>${bar(j)}<span class="ln">${esc(j.line)}</span><span class="pc">${j.status === "running" ? Math.round(j.p) + "%" : t("s." + j.status)}</span></button>`).join("")}</div>`;
       }).join("")}</section>`;
   }
 
@@ -234,7 +237,7 @@
   const view = $("#view");
   view.addEventListener("click", (e) => {
     const el = (s) => e.target.closest(s);
-    const m = el("[data-mode]"); if (m) { S.mode = m.dataset.mode; return A.render(); }
+    const m = el("[data-mode]"); if (m) { S.mode = m.dataset.mode; return onTerm() ? A.go("#/cockpit") : A.render(); }
     const j = el("[data-job]"); if (j) { S.open = S.open === j.dataset.job ? null : j.dataset.job; return A.render(); }
     if (el("[data-close]")) { S.open = null; return A.render(); }
     const rt = el("[data-retry]"); if (rt) { const x = jobs.find((y) => y.name === rt.dataset.retry); x.status = "running"; x.why = null; x.line = lineFor(x); feed(`${x.name} retried`, "ok"); toast(t("t.retried", { n: x.name })); return paint(); }
@@ -257,6 +260,48 @@
     if (e.key === "ArrowUp" && S.hist.length) { e.preventDefault(); S.hi = Math.min(S.hist.length - 1, S.hi + 1); e.target.value = S.hist[S.hi]; }
     if (e.key === "ArrowDown") { e.preventDefault(); S.hi = Math.max(-1, S.hi - 1); e.target.value = S.hi < 0 ? "" : S.hist[S.hi]; }
   });
+
+  /* ---------- light and dark: drag the knob to the other end of its pod, or click it ---------- */
+  const knob = $(".knob"), pod = knob.parentElement;
+  const isNight = () => document.body.classList.contains("night");
+  // the pod stands up on desktop and lies down on a phone; dark is up, or left
+  const sideways = () => getComputedStyle(pod).flexDirection.startsWith("row");
+  const place = (d) => { knob.style.transform = d ? (sideways() ? `translateX(${d}px)` : `translateY(${d}px)`) : ""; };
+  const at = () => { const r = knob.getBoundingClientRect(); return sideways() ? r.left : r.top; };
+  function setNight(on, save = true) {
+    const from = at();
+    knob.classList.remove("settle"); place(0);
+    document.body.classList.toggle("night", on);
+    knob.setAttribute("aria-checked", String(on));
+    $("meta[name=theme-color]").content = on ? "#1c1f25" : "#c9d2dd";
+    if (save) { try { localStorage.setItem("cc-demo-night", on ? "1" : "0"); } catch {} }
+    place(from - at()); knob.offsetWidth; // start from where it was, then glide home
+    knob.classList.add("settle"); place(0);
+  }
+  let drag = null, dragged = false;
+  knob.addEventListener("pointerdown", (e) => {
+    if (e.button) return;
+    dragged = false; knob.classList.remove("settle"); place(0);
+    const x = sideways();
+    drag = { x, start: x ? e.clientX : e.clientY, d: 0, dir: isNight() ? 1 : -1, max: x ? pod.clientWidth - 10 - knob.offsetWidth : pod.clientHeight - 14 - knob.offsetHeight };
+    knob.setPointerCapture(e.pointerId);
+  });
+  knob.addEventListener("pointermove", (e) => {
+    if (!drag) return;
+    const d = ((drag.x ? e.clientX : e.clientY) - drag.start) * drag.dir;
+    if (Math.abs(d) >= 5) dragged = true;
+    if (dragged) { drag.d = Math.max(0, Math.min(drag.max, d)); place(drag.d * drag.dir); }
+  });
+  const release = (e) => {
+    if (!drag) return;
+    const flip = e.type === "pointerup" && dragged && drag.d > drag.max / 2;
+    drag = null;
+    if (flip) setNight(!isNight()); else { knob.classList.add("settle"); place(0); }
+  };
+  knob.addEventListener("pointerup", release);
+  knob.addEventListener("pointercancel", release);
+  knob.addEventListener("click", (e) => { if (dragged && e.detail) { dragged = false; return; } setNight(!isNight()); });
+  setNight(isNight(), false);
 
   out('<span class="g">AIOS command center</span> · demo build · every job here is simulated', "");
   out(`<span class="dim">${t("term.hint")}</span>`);

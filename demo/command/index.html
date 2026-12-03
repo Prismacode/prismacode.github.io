@@ -6,7 +6,7 @@
 <title>Command Center · live demo</title>
 <meta name="x-title-key" content="cc.title">
 <meta name="description" content="One screen for every project, pipeline, agent and terminal. Sample data, runs in your browser.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#c9d2dd">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121212'/%3E%3Ccircle cx='44' cy='42' r='6' fill='%2317b07f'/%3E%3Ctext x='12' y='45' font-family='Arial' font-weight='700' font-size='30' fill='%23fff'%3EJ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +15,8 @@
 <link rel="stylesheet" href="/kit/demos.css">
 <link rel="stylesheet" href="command.css">
 </head>
-<body class="demo dark command">
+<body class="demo command">
+<script>try { if (localStorage.getItem("cc-demo-night") === "1") document.body.classList.add("night"); } catch {}</script>
 <header class="dbar"><div class="in">
   <a class="back" href="/#demos" data-loc="/#demos">← <span data-i18n="chrome.back">All demos</span></a>
   <span class="sep"></span>
@@ -30,13 +31,22 @@
 
 <div class="app">
   <aside class="side">
-    <div class="side-brand"><span class="logo" style="background:#35d68f">CC</span><div><b>A.I.O.S.</b><span data-i18n="cc.sub">Command Center</span></div></div>
-    <nav aria-label="Sections"></nav>
-    <p class="note"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg><span data-i18n="chrome.private">Runs entirely in your browser. Nothing you do here is sent anywhere.</span></p>
+    <div class="pod pod-nav">
+      <nav aria-label="Sections" data-i18n-attr="aria-label:nav.label"></nav>
+      <span class="pod-word" aria-hidden="true">Command Center</span>
+    </div>
+    <div class="pod pod-style">
+      <span class="pod-word" aria-hidden="true" data-i18n="knob.word">Style</span>
+      <button type="button" class="knob" role="switch" aria-checked="false" aria-label="Dark mode" data-i18n-attr="aria-label:knob.label;title:knob.tip">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3M6 6l2.1 2.1M15.9 15.9 18 18M18 6l-2.1 2.1M8.1 15.9 6 18"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.2A8 8 0 0 1 9.8 4.5a8 8 0 1 0 9.7 9.7z"/></svg>
+      </button>
+    </div>
   </aside>
   <div>
-    <nav class="mobile-tabs" aria-label="Sections"></nav>
+    <nav class="mobile-tabs" hidden></nav>
     <main class="main" id="view"></main>
+    <p class="cc-note"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg><span data-i18n="chrome.private">Runs entirely in your browser. Nothing you do here is sent anywhere.</span></p>
   </div>
 </div>
 
